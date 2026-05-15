@@ -18,7 +18,7 @@ void limparTela();
 
 // 3. Função Principal
 int main() {
-    Conta minhaConta = {1234, 5566, 1000.0, "Estudante FIAP"};
+    Conta minhaConta = {1234, 230706, 1000.0, "Estudante FIAP"};
     int opcao, senhaDigitada;
 
     printf("--- ATM FIAP ---\n");
